@@ -1,0 +1,1 @@
+Cut-out clothing images.
